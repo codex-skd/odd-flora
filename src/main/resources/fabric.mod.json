@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "odd_flora",
+  "version": "${version}",
+  "name": "Odd Flora",
+  "description": "Adds seven weird and wonderful plants to the world. An unofficial Fabric 1.21.1 port of Broglis Plants by Brogli.",
+  "authors": [
+    "Brogli (original Broglis Plants)",
+    "Stalking Dragons"
+  ],
+  "contact": {
+  },
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "odd_flora.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "com.skd.oddflora.OddFlora"
+    ],
+    "client": [
+      "com.skd.oddflora.client.ClientModEvents"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "geckolib": ">=4.6"
+  },
+  "custom": {
+    "credits": "Unofficial port of Broglis Plants by Brogli (MIT)"
+  }
+}

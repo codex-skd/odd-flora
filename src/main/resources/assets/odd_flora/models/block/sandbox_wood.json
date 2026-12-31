@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "odd_flora:block/sandbox_log",
+    "side": "odd_flora:block/sandbox_log"
+  }
+}

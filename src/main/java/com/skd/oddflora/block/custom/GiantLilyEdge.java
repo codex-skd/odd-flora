@@ -1,0 +1,139 @@
+package com.skd.oddflora.block.custom;
+
+import com.mojang.serialization.MapCodec;
+import com.skd.oddflora.registry.OddFloraBlocks;
+import com.skd.oddflora.registry.OddFloraItems;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.tags.FluidTags;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.HorizontalDirectionalBlock;
+import net.minecraft.world.level.block.LiquidBlockContainer;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.DirectionProperty;
+import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.level.material.Fluid;
+import net.minecraft.world.level.material.FluidState;
+import net.minecraft.world.level.material.Fluids;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.VoxelShape;
+import org.jetbrains.annotations.Nullable;
+
+public class GiantLilyEdge extends HorizontalDirectionalBlock implements LiquidBlockContainer {
+    public static final MapCodec<GiantLilyEdge> CODEC = simpleCodec(GiantLilyEdge::new);
+    public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
+    protected static final VoxelShape NORTH_SHAPE = Block.box(0.0, 14.0, 2.0, 16.0, 16.0, 16.0);
+    protected static final VoxelShape EAST_SHAPE = Block.box(0.0, 14.0, 0.0, 14.0, 16.0, 16.0);
+    protected static final VoxelShape SOUTH_SHAPE = Block.box(0.0, 14.0, 0.0, 16.0, 16.0, 14.0);
+    protected static final VoxelShape WEST_SHAPE = Block.box(2.0, 14.0, 0.0, 16.0, 16.0, 16.0);
+    protected static final VoxelShape NORTH_SUPPORT_SHAPE = Block.box(0.0, 14.0, 2.0, 16.0, 15.0, 16.0);
+    protected static final VoxelShape EAST_SUPPORT_SHAPE = Block.box(0.0, 14.0, 0.0, 14.0, 15.0, 16.0);
+    protected static final VoxelShape SOUTH_SUPPORT_SHAPE = Block.box(0.0, 14.0, 0.0, 16.0, 15.0, 14.0);
+    protected static final VoxelShape WEST_SUPPORT_SHAPE = Block.box(2.0, 14.0, 0.0, 16.0, 15.0, 16.0);
+
+    public GiantLilyEdge(Properties pProperties) {
+        super(pProperties);
+    }
+
+    @Override
+    protected MapCodec<? extends HorizontalDirectionalBlock> codec() {
+        return CODEC;
+    }
+
+    @Override
+    public VoxelShape getCollisionShape(BlockState pState, BlockGetter pLevel, BlockPos pPos, CollisionContext pContext) {
+        Direction direction = pState.getValue(FACING);
+        return switch (direction) {
+            case NORTH -> NORTH_SUPPORT_SHAPE;
+            case SOUTH -> SOUTH_SUPPORT_SHAPE;
+            case WEST -> WEST_SUPPORT_SHAPE;
+            default -> EAST_SUPPORT_SHAPE;
+        };
+    }
+
+    @Override
+    public VoxelShape getShape(BlockState pState, BlockGetter pLevel, BlockPos pPos, CollisionContext pContext) {
+        Direction direction = pState.getValue(FACING);
+        return switch (direction) {
+            case NORTH -> NORTH_SHAPE;
+            case SOUTH -> SOUTH_SHAPE;
+            case WEST -> WEST_SHAPE;
+            default -> EAST_SHAPE;
+        };
+    }
+
+    @Override
+    public BlockState updateShape(BlockState pState, Direction pDirection, BlockState pNeighborState, LevelAccessor pLevel, BlockPos pPos, BlockPos pNeighborPos) {
+        return pDirection == pState.getValue(FACING).getOpposite() && !pState.canSurvive(pLevel, pPos)
+                ? Blocks.AIR.defaultBlockState()
+                : super.updateShape(pState, pDirection, pNeighborState, pLevel, pPos, pNeighborPos);
+    }
+
+    @Override
+    public boolean canSurvive(BlockState pState, LevelReader pLevel, BlockPos pPos) {
+        BlockPos blockpos = pPos.relative(pState.getValue(FACING), -1);
+        return pLevel.getBlockState(blockpos).is(OddFloraBlocks.GIANT_LILY);
+    }
+
+    @Override
+    public BlockState rotate(BlockState pState, Rotation pRotation) {
+        return pState.setValue(FACING, pRotation.rotate(pState.getValue(FACING)));
+    }
+
+    @Override
+    public BlockState mirror(BlockState pState, Mirror pMirror) {
+        return pState.rotate(pMirror.getRotation(pState.getValue(FACING)));
+    }
+
+    @Override
+    protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> pBuilder) {
+        pBuilder.add(new Property[]{FACING});
+    }
+
+    @Override
+    public boolean canPlaceLiquid(@Nullable Player pPlayer, BlockGetter pLevel, BlockPos pPos, BlockState pState, Fluid pFluid) {
+        return false;
+    }
+
+    @Override
+    public boolean placeLiquid(LevelAccessor pLevel, BlockPos pPos, BlockState pState, FluidState pFluidState) {
+        return false;
+    }
+
+    @Nullable
+    @Override
+    public BlockState getStateForPlacement(BlockPlaceContext pContext) {
+        FluidState fluidstate = pContext.getLevel().getFluidState(pContext.getClickedPos());
+        return fluidstate.is(FluidTags.WATER) && fluidstate.getAmount() == 8 ? super.getStateForPlacement(pContext) : null;
+    }
+
+    @Override
+    public void onRemove(BlockState pState, Level pLevel, BlockPos pPos, BlockState pNewState, boolean pMovedByPiston) {
+        if (pLevel.getBlockState(pPos.relative(pState.getValue(FACING), -1)).is(OddFloraBlocks.GIANT_LILY)) {
+            pLevel.destroyBlock(pPos.relative(pState.getValue(FACING), -1), true);
+        }
+
+        super.onRemove(pState, pLevel, pPos, pNewState, pMovedByPiston);
+    }
+
+    @Override
+    public FluidState getFluidState(BlockState pState) {
+        return Fluids.WATER.getSource(false);
+    }
+
+    @Override
+    public Item asItem() {
+        return OddFloraItems.GIANT_LILY_ITEM;
+    }
+}

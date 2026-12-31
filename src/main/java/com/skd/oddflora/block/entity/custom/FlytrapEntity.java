@@ -1,0 +1,79 @@
+package com.skd.oddflora.block.entity.custom;
+
+import com.skd.oddflora.block.custom.Flytrap;
+import com.skd.oddflora.registry.OddFloraBlockEntities;
+import net.minecraft.core.BlockPos;
+import net.minecraft.sounds.SoundEvents;
+import net.minecraft.sounds.SoundSource;
+import net.minecraft.world.entity.monster.Monster;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.phys.AABB;
+import software.bernie.geckolib.animatable.GeoBlockEntity;
+import software.bernie.geckolib.animatable.SingletonGeoAnimatable;
+import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
+import software.bernie.geckolib.animation.AnimationController;
+import software.bernie.geckolib.animation.AnimationState;
+import software.bernie.geckolib.animation.PlayState;
+import software.bernie.geckolib.animation.RawAnimation;
+import software.bernie.geckolib.animation.AnimatableManager.ControllerRegistrar;
+import software.bernie.geckolib.animation.Animation.LoopType;
+import software.bernie.geckolib.util.GeckoLibUtil;
+
+import java.util.List;
+
+public class FlytrapEntity extends BlockEntity implements GeoBlockEntity {
+    private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
+
+    public FlytrapEntity(BlockPos pPos, BlockState pBlockState) {
+        super(OddFloraBlockEntities.FLYTRAP_ENTITY, pPos, pBlockState);
+        SingletonGeoAnimatable.registerSyncedAnimatable(this);
+    }
+
+    @Override
+    public void registerControllers(ControllerRegistrar controllerRegistrar) {
+        controllerRegistrar.add(new AnimationController<>(this, "controller", 0, this::predicate)
+                .setSoundKeyframeHandler(state -> {
+                    if (state.getKeyframeData().getSound().matches("snap")) {
+                        this.getLevel().playLocalSound(
+                                this.getBlockPos().getX(),
+                                this.getBlockPos().getY(),
+                                this.getBlockPos().getZ(),
+                                SoundEvents.GENERIC_EAT,
+                                SoundSource.BLOCKS,
+                                0.8F,
+                                0.5F + this.getLevel().getRandom().nextFloat(),
+                                false
+                        );
+                    }
+                })
+        );
+    }
+
+    private <T extends software.bernie.geckolib.animatable.GeoAnimatable> PlayState predicate(AnimationState<T> tAnimationState) {
+        if (this.getBlockState().getBlock() instanceof Flytrap && this.getBlockState().getValue(Flytrap.SNAPPING)) {
+            tAnimationState.getController().setAnimation(RawAnimation.begin().then("snap", LoopType.LOOP));
+            return PlayState.CONTINUE;
+        } else {
+            tAnimationState.getController().setAnimation(RawAnimation.begin().then("idle", LoopType.LOOP));
+            return PlayState.CONTINUE;
+        }
+    }
+
+    @Override
+    public AnimatableInstanceCache getAnimatableInstanceCache() {
+        return this.cache;
+    }
+
+    public void tick(Level serverLevel, BlockPos pPos) {
+        AABB aabb = new AABB(pPos);
+        List<Player> playerList = serverLevel.getEntitiesOfClass(Player.class, aabb);
+        List<Monster> monsterList = serverLevel.getEntitiesOfClass(Monster.class, aabb);
+        if (playerList.isEmpty() && monsterList.isEmpty()) {
+            serverLevel.setBlock(pPos, serverLevel.getBlockEntity(pPos).getBlockState().setValue(Flytrap.SNAPPING, Boolean.FALSE), 2);
+        }
+    }
+}
