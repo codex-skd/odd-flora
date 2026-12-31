@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "Radice di mandragora",
+  "block.odd_flora.flytrap": "Acchiappamosche",
+  "block.odd_flora.pitcher_plant": "Pianta trappola",
+  "block.odd_flora.sundew": "Drosera",
+  "block.odd_flora.stinky_flower": "Fiore puzzolente",
+  "block.odd_flora.giant_lily": "Ninfea gigante",
+  "block.odd_flora.giant_lily_edge": "Ninfea gigante",
+  "block.odd_flora.giant_lily_corner": "Ninfea gigante",
+  "block.odd_flora.stem": "Gambo di ninfea gigante",
+  "block.odd_flora.seed_bomb": "Bomba di semi di hura",
+  "block.odd_flora.sandbox_log": "Tronco di hura",
+  "block.odd_flora.sandbox_wood": "Legno di hura",
+  "block.odd_flora.sandbox_leaves": "Foglie di hura",
+  "block.odd_flora.sandbox_sapling": "Germoglio di hura",
+  "block.odd_flora.totem": "Totem",
+  "block.odd_flora.thorn": "Spina",
+
+  "entity.odd_flora.mandrake_entity": "Mandragora",
+  "entity.odd_flora.primed_seed_bomb": "Bomba di semi di hura innescata",
+
+  "sounds.odd_flora.pitcher_plant_burps": "Rutto di pianta trappola",
+  "sounds.odd_flora.mandrake_cry_1": "Grido di mandragora",
+  "sounds.odd_flora.mandrake_cry_2": "Grido di mandragora",
+  "sounds.odd_flora.mandrake_cry_3": "Grido di mandragora",
+  "sounds.odd_flora.mandrake_cry_4": "Grido di mandragora",
+  "sounds.odd_flora.mandrake_cry_5": "Grido di mandragora"
+}
