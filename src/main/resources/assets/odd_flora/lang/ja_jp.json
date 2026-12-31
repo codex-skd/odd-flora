@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "マンドレイクの根",
+  "block.odd_flora.flytrap": "ハエトリグサ",
+  "block.odd_flora.pitcher_plant": "落とし穴式食虫植物",
+  "block.odd_flora.sundew": "モウセンゴケ",
+  "block.odd_flora.stinky_flower": "くさい花",
+  "block.odd_flora.giant_lily": "巨大なスイレンの葉",
+  "block.odd_flora.giant_lily_edge": "巨大なスイレンの葉",
+  "block.odd_flora.giant_lily_corner": "巨大なスイレンの葉",
+  "block.odd_flora.stem": "巨大なスイレンの葉の茎",
+  "block.odd_flora.seed_bomb": "スナバコノキの種爆弾",
+  "block.odd_flora.sandbox_log": "スナバコノキの原木",
+  "block.odd_flora.sandbox_wood": "スナバコノキの木",
+  "block.odd_flora.sandbox_leaves": "スナバコノキの葉",
+  "block.odd_flora.sandbox_sapling": "スナバコノキの苗木",
+  "block.odd_flora.totem": "トーテム",
+  "block.odd_flora.thorn": "トゲ",
+
+  "entity.odd_flora.mandrake_entity": "マンドレイク",
+  "entity.odd_flora.primed_seed_bomb": "点火されたスナバコノキの種爆弾",
+
+  "sounds.odd_flora.pitcher_plant_burps": "落とし穴式食虫植物がげっぷをする",
+  "sounds.odd_flora.mandrake_cry_1": "マンドレイクが叫ぶ",
+  "sounds.odd_flora.mandrake_cry_2": "マンドレイクが叫ぶ",
+  "sounds.odd_flora.mandrake_cry_3": "マンドレイクが叫ぶ",
+  "sounds.odd_flora.mandrake_cry_4": "マンドレイクが叫ぶ",
+  "sounds.odd_flora.mandrake_cry_5": "マンドレイクが叫ぶ"
+}

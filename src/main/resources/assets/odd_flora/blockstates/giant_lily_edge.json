@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=east":
+      { "model": "odd_flora:block/giant_lily_edge", "y": 90},
+    "facing=north":
+      { "model": "odd_flora:block/giant_lily_edge"},
+    "facing=south":
+      { "model": "odd_flora:block/giant_lily_edge", "y": 180},
+    "facing=west":
+      { "model": "odd_flora:block/giant_lily_edge", "y": 270}
+  }
+}

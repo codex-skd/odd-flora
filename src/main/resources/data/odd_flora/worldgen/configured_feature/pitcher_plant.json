@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:simple_block",
+  "config": {
+    "to_place": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "odd_flora:pitcher_plant",
+        "Properties": {
+          "can_summon": "false",
+          "facing": "north"
+        }
+      }
+    }
+  }
+}
