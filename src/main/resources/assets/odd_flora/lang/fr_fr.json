@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "Racine de mandragore",
+  "block.odd_flora.flytrap": "Attrape-mouche",
+  "block.odd_flora.pitcher_plant": "Plante piège",
+  "block.odd_flora.sundew": "Droséra",
+  "block.odd_flora.stinky_flower": "Fleur puante",
+  "block.odd_flora.giant_lily": "Nénuphar géant",
+  "block.odd_flora.giant_lily_edge": "Nénuphar géant",
+  "block.odd_flora.giant_lily_corner": "Nénuphar géant",
+  "block.odd_flora.stem": "Tige de nénuphar géant",
+  "block.odd_flora.seed_bomb": "Bombe de graines de sablier",
+  "block.odd_flora.sandbox_log": "Bûche de sablier",
+  "block.odd_flora.sandbox_wood": "Bois de sablier",
+  "block.odd_flora.sandbox_leaves": "Feuilles de sablier",
+  "block.odd_flora.sandbox_sapling": "Pousse de sablier",
+  "block.odd_flora.totem": "Totem",
+  "block.odd_flora.thorn": "Épine",
+
+  "entity.odd_flora.mandrake_entity": "Mandragore",
+  "entity.odd_flora.primed_seed_bomb": "Bombe de graines de sablier amorcée",
+
+  "sounds.odd_flora.pitcher_plant_burps": "Rot de plante piège",
+  "sounds.odd_flora.mandrake_cry_1": "Cri de mandragore",
+  "sounds.odd_flora.mandrake_cry_2": "Cri de mandragore",
+  "sounds.odd_flora.mandrake_cry_3": "Cri de mandragore",
+  "sounds.odd_flora.mandrake_cry_4": "Cri de mandragore",
+  "sounds.odd_flora.mandrake_cry_5": "Cri de mandragore"
+}

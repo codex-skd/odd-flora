@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "Alraunenwurzel",
+  "block.odd_flora.flytrap": "Fliegenfalle",
+  "block.odd_flora.pitcher_plant": "Fallgrubenpflanze",
+  "block.odd_flora.sundew": "Sonnentau",
+  "block.odd_flora.stinky_flower": "Stinkblume",
+  "block.odd_flora.giant_lily": "Riesen-Seerose",
+  "block.odd_flora.giant_lily_edge": "Riesen-Seerose",
+  "block.odd_flora.giant_lily_corner": "Riesen-Seerose",
+  "block.odd_flora.stem": "Stiel der Riesen-Seerose",
+  "block.odd_flora.seed_bomb": "Sandbüchsenbaum-Samenbombe",
+  "block.odd_flora.sandbox_log": "Sandbüchsenbaumstamm",
+  "block.odd_flora.sandbox_wood": "Sandbüchsenbaumholz",
+  "block.odd_flora.sandbox_leaves": "Sandbüchsenbaumlaub",
+  "block.odd_flora.sandbox_sapling": "Sandbüchsenbaumsetzling",
+  "block.odd_flora.totem": "Totem",
+  "block.odd_flora.thorn": "Dorn",
+
+  "entity.odd_flora.mandrake_entity": "Alraune",
+  "entity.odd_flora.primed_seed_bomb": "Gezündete Sandbüchsenbaum-Samenbombe",
+
+  "sounds.odd_flora.pitcher_plant_burps": "Fallgrubenpflanze rülpst",
+  "sounds.odd_flora.mandrake_cry_1": "Alraune schreit",
+  "sounds.odd_flora.mandrake_cry_2": "Alraune schreit",
+  "sounds.odd_flora.mandrake_cry_3": "Alraune schreit",
+  "sounds.odd_flora.mandrake_cry_4": "Alraune schreit",
+  "sounds.odd_flora.mandrake_cry_5": "Alraune schreit"
+}

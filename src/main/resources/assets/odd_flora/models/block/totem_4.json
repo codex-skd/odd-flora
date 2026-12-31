@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "odd_flora:block/totem_top",
+    "side": "odd_flora:block/totem_4"
+  }
+}

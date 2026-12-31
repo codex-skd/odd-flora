@@ -1,0 +1,30 @@
+package com.skd.oddflora.registry;
+
+import com.skd.oddflora.OddFlora;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.sounds.SoundEvent;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+public class OddFloraSounds {
+    public static final DeferredRegister<SoundEvent> SOUND_EVENTS =
+            DeferredRegister.create(BuiltInRegistries.SOUND_EVENT, OddFlora.MOD_ID);
+
+    public static final DeferredHolder<SoundEvent, SoundEvent> PITCHER_PLANT_BURPS = registerSoundEvents("pitcher_plant_burps");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MANDRAKE_CRY_1 = registerSoundEvents("mandrake_cry_1");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MANDRAKE_CRY_2 = registerSoundEvents("mandrake_cry_2");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MANDRAKE_CRY_3 = registerSoundEvents("mandrake_cry_3");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MANDRAKE_CRY_4 = registerSoundEvents("mandrake_cry_4");
+    public static final DeferredHolder<SoundEvent, SoundEvent> MANDRAKE_CRY_5 = registerSoundEvents("mandrake_cry_5");
+
+    private static DeferredHolder<SoundEvent, SoundEvent> registerSoundEvents(String name) {
+        return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(
+                Identifier.fromNamespaceAndPath(OddFlora.MOD_ID, name)));
+    }
+
+    public static void register(IEventBus eventBus) {
+        SOUND_EVENTS.register(eventBus);
+    }
+}
