@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "Корень мандрагоры",
+  "block.odd_flora.flytrap": "Мухоловка",
+  "block.odd_flora.pitcher_plant": "Растение-ловушка",
+  "block.odd_flora.sundew": "Росянка",
+  "block.odd_flora.stinky_flower": "Вонючий цветок",
+  "block.odd_flora.giant_lily": "Гигантская кувшинка",
+  "block.odd_flora.giant_lily_edge": "Гигантская кувшинка",
+  "block.odd_flora.giant_lily_corner": "Гигантская кувшинка",
+  "block.odd_flora.stem": "Стебель гигантской кувшинки",
+  "block.odd_flora.seed_bomb": "Семенная бомба хуры",
+  "block.odd_flora.sandbox_log": "Бревно хуры",
+  "block.odd_flora.sandbox_wood": "Древесина хуры",
+  "block.odd_flora.sandbox_leaves": "Листва хуры",
+  "block.odd_flora.sandbox_sapling": "Саженец хуры",
+  "block.odd_flora.totem": "Тотем",
+  "block.odd_flora.thorn": "Шип",
+
+  "entity.odd_flora.mandrake_entity": "Мандрагора",
+  "entity.odd_flora.primed_seed_bomb": "Активированная семенная бомба хуры",
+
+  "sounds.odd_flora.pitcher_plant_burps": "Растение-ловушка рыгает",
+  "sounds.odd_flora.mandrake_cry_1": "Мандрагора кричит",
+  "sounds.odd_flora.mandrake_cry_2": "Мандрагора кричит",
+  "sounds.odd_flora.mandrake_cry_3": "Мандрагора кричит",
+  "sounds.odd_flora.mandrake_cry_4": "Мандрагора кричит",
+  "sounds.odd_flora.mandrake_cry_5": "Мандрагора кричит"
+}

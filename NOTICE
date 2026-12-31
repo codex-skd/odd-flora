@@ -1,0 +1,21 @@
+Odd Flora
+=========
+
+Odd Flora is an unofficial port of Broglis Plants (Minecraft 1.20.1, Forge) by
+Brogli to Minecraft 26.1.2 (Fabric).
+The code and assets have been modified (renamed, ported to the Minecraft 26.1.2 and Fabric APIs).
+Licensed under the MIT License (see LICENSE). The original Broglis Plants is
+also MIT-licensed; the original copyright is retained above.
+
+Copyright (c) Brogli (Broglis Plants)
+Copyright (c) 2026 Stalking Dragons (port)
+
+Lineage
+-------
+- Broglis Plants by Brogli, MIT.
+  Original project: https://www.curseforge.com/minecraft/mc-mods/broglis-plants
+  (CurseForge project 693317). This port started from Broglis Plants 1.1 for
+  Forge 1.20.1, working from the released jar.
+  Original source: https://github.com/Brugli/BroglisPlants1.20
+
+Odd Flora is unofficial and is not affiliated with or endorsed by the author above.

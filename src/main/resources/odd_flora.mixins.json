@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.skd.oddflora.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AxeItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
