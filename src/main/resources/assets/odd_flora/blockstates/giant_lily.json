@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "conditional=true": {"model": "odd_flora:block/giant_lily"},
+    "conditional=false": {"model": "odd_flora:block/small_giant_lily"}
+  }
+}
