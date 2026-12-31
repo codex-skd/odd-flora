@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "만드레이크 뿌리",
+  "block.odd_flora.flytrap": "파리지옥",
+  "block.odd_flora.pitcher_plant": "포충낭 식물",
+  "block.odd_flora.sundew": "끈끈이주걱",
+  "block.odd_flora.stinky_flower": "냄새나는 꽃",
+  "block.odd_flora.giant_lily": "거대한 수련잎",
+  "block.odd_flora.giant_lily_edge": "거대한 수련잎",
+  "block.odd_flora.giant_lily_corner": "거대한 수련잎",
+  "block.odd_flora.stem": "거대한 수련잎 줄기",
+  "block.odd_flora.seed_bomb": "후라나무 씨앗 폭탄",
+  "block.odd_flora.sandbox_log": "후라나무 원목",
+  "block.odd_flora.sandbox_wood": "후라나무",
+  "block.odd_flora.sandbox_leaves": "후라나무 잎",
+  "block.odd_flora.sandbox_sapling": "후라나무 묘목",
+  "block.odd_flora.totem": "토템",
+  "block.odd_flora.thorn": "가시",
+
+  "entity.odd_flora.mandrake_entity": "만드레이크",
+  "entity.odd_flora.primed_seed_bomb": "점화된 후라나무 씨앗 폭탄",
+
+  "sounds.odd_flora.pitcher_plant_burps": "포충낭 식물이 트림한다",
+  "sounds.odd_flora.mandrake_cry_1": "만드레이크가 울부짖는다",
+  "sounds.odd_flora.mandrake_cry_2": "만드레이크가 울부짖는다",
+  "sounds.odd_flora.mandrake_cry_3": "만드레이크가 울부짖는다",
+  "sounds.odd_flora.mandrake_cry_4": "만드레이크가 울부짖는다",
+  "sounds.odd_flora.mandrake_cry_5": "만드레이크가 울부짖는다"
+}

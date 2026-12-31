@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "Raíz de mandrágora",
+  "block.odd_flora.flytrap": "Atrapamoscas",
+  "block.odd_flora.pitcher_plant": "Planta trampa",
+  "block.odd_flora.sundew": "Rocío de sol",
+  "block.odd_flora.stinky_flower": "Flor apestosa",
+  "block.odd_flora.giant_lily": "Nenúfar gigante",
+  "block.odd_flora.giant_lily_edge": "Nenúfar gigante",
+  "block.odd_flora.giant_lily_corner": "Nenúfar gigante",
+  "block.odd_flora.stem": "Tallo de nenúfar gigante",
+  "block.odd_flora.seed_bomb": "Bomba de semillas de jabillo",
+  "block.odd_flora.sandbox_log": "Tronco de jabillo",
+  "block.odd_flora.sandbox_wood": "Madera de jabillo",
+  "block.odd_flora.sandbox_leaves": "Hojas de jabillo",
+  "block.odd_flora.sandbox_sapling": "Brote de jabillo",
+  "block.odd_flora.totem": "Tótem",
+  "block.odd_flora.thorn": "Espina",
+
+  "entity.odd_flora.mandrake_entity": "Mandrágora",
+  "entity.odd_flora.primed_seed_bomb": "Bomba de semillas de jabillo activada",
+
+  "sounds.odd_flora.pitcher_plant_burps": "Eructo de planta trampa",
+  "sounds.odd_flora.mandrake_cry_1": "Grito de mandrágora",
+  "sounds.odd_flora.mandrake_cry_2": "Grito de mandrágora",
+  "sounds.odd_flora.mandrake_cry_3": "Grito de mandrágora",
+  "sounds.odd_flora.mandrake_cry_4": "Grito de mandrágora",
+  "sounds.odd_flora.mandrake_cry_5": "Grito de mandrágora"
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "odd_flora:block/sandbox_leaves_fast"
+  }
+}
