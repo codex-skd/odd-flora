@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "曼德拉草根",
+  "block.odd_flora.flytrap": "捕蝇草",
+  "block.odd_flora.pitcher_plant": "陷阱植物",
+  "block.odd_flora.sundew": "茅膏菜",
+  "block.odd_flora.stinky_flower": "臭花",
+  "block.odd_flora.giant_lily": "巨型睡莲",
+  "block.odd_flora.giant_lily_edge": "巨型睡莲",
+  "block.odd_flora.giant_lily_corner": "巨型睡莲",
+  "block.odd_flora.stem": "巨型睡莲茎",
+  "block.odd_flora.seed_bomb": "沙盒树种子炸弹",
+  "block.odd_flora.sandbox_log": "沙盒树原木",
+  "block.odd_flora.sandbox_wood": "沙盒树木",
+  "block.odd_flora.sandbox_leaves": "沙盒树树叶",
+  "block.odd_flora.sandbox_sapling": "沙盒树树苗",
+  "block.odd_flora.totem": "图腾",
+  "block.odd_flora.thorn": "荆棘",
+
+  "entity.odd_flora.mandrake_entity": "曼德拉草",
+  "entity.odd_flora.primed_seed_bomb": "激活的沙盒树种子炸弹",
+
+  "sounds.odd_flora.pitcher_plant_burps": "陷阱植物：打嗝",
+  "sounds.odd_flora.mandrake_cry_1": "曼德拉草：哭喊",
+  "sounds.odd_flora.mandrake_cry_2": "曼德拉草：哭喊",
+  "sounds.odd_flora.mandrake_cry_3": "曼德拉草：哭喊",
+  "sounds.odd_flora.mandrake_cry_4": "曼德拉草：哭喊",
+  "sounds.odd_flora.mandrake_cry_5": "曼德拉草：哭喊"
+}
