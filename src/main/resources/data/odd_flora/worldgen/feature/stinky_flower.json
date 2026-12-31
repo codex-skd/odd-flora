@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "id": "odd_flora:stinky_flower",
+    "properties": {
+      "facing": "north"
+    }
+  }
+}

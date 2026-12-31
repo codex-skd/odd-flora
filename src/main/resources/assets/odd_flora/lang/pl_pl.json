@@ -1,0 +1,30 @@
+{
+  "itemGroup.odd_flora": "Odd Flora",
+
+  "block.odd_flora.mandrake_root": "Korzeń mandragory",
+  "block.odd_flora.flytrap": "Muchołówka",
+  "block.odd_flora.pitcher_plant": "Roślina pułapka",
+  "block.odd_flora.sundew": "Rosiczka",
+  "block.odd_flora.stinky_flower": "Cuchnący kwiat",
+  "block.odd_flora.giant_lily": "Olbrzymia lilia wodna",
+  "block.odd_flora.giant_lily_edge": "Olbrzymia lilia wodna",
+  "block.odd_flora.giant_lily_corner": "Olbrzymia lilia wodna",
+  "block.odd_flora.stem": "Łodyga olbrzymiej lilii wodnej",
+  "block.odd_flora.seed_bomb": "Bomba nasienna hury",
+  "block.odd_flora.sandbox_log": "Kłoda hury",
+  "block.odd_flora.sandbox_wood": "Drewno hury",
+  "block.odd_flora.sandbox_leaves": "Liście hury",
+  "block.odd_flora.sandbox_sapling": "Sadzonka hury",
+  "block.odd_flora.totem": "Totem",
+  "block.odd_flora.thorn": "Cierń",
+
+  "entity.odd_flora.mandrake_entity": "Mandragora",
+  "entity.odd_flora.primed_seed_bomb": "Aktywowana bomba nasienna hury",
+
+  "sounds.odd_flora.pitcher_plant_burps": "Beknięcie rośliny pułapki",
+  "sounds.odd_flora.mandrake_cry_1": "Krzyk mandragory",
+  "sounds.odd_flora.mandrake_cry_2": "Krzyk mandragory",
+  "sounds.odd_flora.mandrake_cry_3": "Krzyk mandragory",
+  "sounds.odd_flora.mandrake_cry_4": "Krzyk mandragory",
+  "sounds.odd_flora.mandrake_cry_5": "Krzyk mandragory"
+}

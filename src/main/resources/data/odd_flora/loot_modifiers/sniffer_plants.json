@@ -1,0 +1,9 @@
+{
+  "type": "odd_flora:sniffer_plants",
+  "conditions": [
+    {
+      "type": "forge:loot_table_id",
+      "loot_table_id": "minecraft:gameplay/sniffer_digging"
+    }
+  ]
+}
