@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "facing=east": [
+      { "model": "odd_flora:block/thorns_1", "y": 90},
+      { "model": "odd_flora:block/thorns_2", "y": 90},
+      { "model": "odd_flora:block/thorns_3", "y": 90},
+      { "model": "odd_flora:block/thorns_4", "y": 90},
+      { "model": "odd_flora:block/thorns_5", "y": 90}
+    ],
+    "facing=north": [
+      { "model": "odd_flora:block/thorns_1"},
+      { "model": "odd_flora:block/thorns_2"},
+      { "model": "odd_flora:block/thorns_3"},
+      { "model": "odd_flora:block/thorns_4"},
+      { "model": "odd_flora:block/thorns_5"}
+    ],
+    "facing=south": [
+      { "model": "odd_flora:block/thorns_1", "y": 180},
+      { "model": "odd_flora:block/thorns_2", "y": 180},
+      { "model": "odd_flora:block/thorns_3", "y": 180},
+      { "model": "odd_flora:block/thorns_4", "y": 180},
+      { "model": "odd_flora:block/thorns_5", "y": 180}
+    ],
+    "facing=west": [
+      { "model": "odd_flora:block/thorns_1", "y": 270},
+      { "model": "odd_flora:block/thorns_2", "y": 270},
+      { "model": "odd_flora:block/thorns_3", "y": 270},
+      { "model": "odd_flora:block/thorns_4", "y": 270},
+      { "model": "odd_flora:block/thorns_5", "y": 270}
+    ]
+  }
+}

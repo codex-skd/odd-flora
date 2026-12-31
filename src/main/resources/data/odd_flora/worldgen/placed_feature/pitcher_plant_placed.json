@@ -1,0 +1,23 @@
+{
+  "feature": "odd_flora:pitcher_plant",
+  "placement": [
+    {
+      "type": "odd_flora:configured_rarity",
+      "plant": "pitcher_plant"
+    },
+    {
+      "type": "minecraft:count",
+      "count": 1
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}
